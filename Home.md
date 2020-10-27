@@ -1,11 +1,11 @@
 
-# Sorting algorithms
+### Sorting algorithms
 
 - mergesort
 - quicksort
 - heapsort
 
-# Search
+### Search
 
 - Depth First Search (DFS)
 - Binary Search
